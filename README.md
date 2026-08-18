@@ -13,9 +13,3 @@ A set of python scripts to extract item images from Mercari.
 1. `python make_vectors.py` to convert the item images to vectors.
 1. `python make_tiles.py` to create a sprite image.
 1. `tensorboard --logdir .` to run Tensorboard and visualize the image vectors.
-
-## Vysor
-
-Vysor needs to be installed to control your tablet from PC.
-
-[Vysor](https://www.vysor.io/)
